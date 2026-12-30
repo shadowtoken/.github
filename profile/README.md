@@ -1,14 +1,12 @@
-# ShadowToken
+## Hi there 👋
 
-AI Agent 工程工具、可复用 Skills 与产品实验组织。
+<!--
 
-## 核心仓库
+**Here are some ideas to get you started:**
 
-- **[CP-Hub](https://github.com/shadowtoken/CP-Hub)**：纯粹、可复用的 AI Agent Skills 集合（`frontend-craft`、`cp-memory`、`gemini-handoff`、`job-search`），按需调用，不含个人数据，与主库 `Creeper998/CP-Hub` 保持同步。
-- **[agent-ops](https://github.com/shadowtoken/agent-ops)**：多 Agent 协作与工程运维工具。
-- **[keystone](https://github.com/shadowtoken/keystone)**：基础工程脚手架与核心组件。
-
-## 协作原则
-
-- 个人敏感数据（简历、投递记录、面试录音与账号密钥）严格独立维护，不进入组织公共/共享 Skills 仓。
-- Skills 按项目与会话按需调用，不做全局批量软链注入。
+🙋‍♀️ A short introduction - what is your organization all about?
+🌈 Contribution guidelines - how can the community get involved?
+👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
+🍿 Fun facts - what does your team eat for breakfast?
+🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+-->
